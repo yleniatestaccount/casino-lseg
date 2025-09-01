@@ -1,0 +1,14 @@
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/BlackjackApplication.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/Suit.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/controller/PlayerController.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/BlackjackController.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/Deck.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/Rank.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/Player.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/service/PlayerService.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/BlackjackGame.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/Card.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/SamplePlayers.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/repository/PlayerRepository.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/BlackjackService.java
+/Users/yleniafedi/demos/agent-mode-demo/blackjack/src/main/java/com/casino/blackjack/model/PlayerEntity.java

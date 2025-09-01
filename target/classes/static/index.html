@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Blackjack</h1>
+        <div id="game-area">
+            <div id="dealer-area">
+                <h2>Dealer</h2>
+                <div id="dealer-cards" class="cards"></div>
+                <div id="dealer-score"></div>
+            </div>
+            <div id="players-area">
+                <!-- Player info will be injected here -->
+            </div>
+        </div>
+        <div id="controls">
+            <input type="text" id="player-names" placeholder="Player names (comma separated)" />
+            <button id="deal-btn">Deal</button>
+            <button id="hit-btn" disabled>Hit</button>
+            <button id="stand-btn" disabled>Stand</button>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
